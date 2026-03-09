@@ -1,1 +1,1 @@
-Mangabeys are primarily frugivorous, meaning that they mainly eat fruit. They also eat nuts, seeds, spiders, various bugs, and flower nectar. They act as both pollinators and seed dispersers in their environment.
+Mangabeys are primarily frugivorous, meaning that they mainly eat fruit. They also eat nuts, seeds, spiders, various bugs, and flower nectar. They act as both pollinators and seed dispersers in their environment. 
