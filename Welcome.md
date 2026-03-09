@@ -1,0 +1,1 @@
+Guanacos are native to dry, open areas in South America. They have notably thick eyelashes to help protect their eyes from dirt and dust in their environment.
